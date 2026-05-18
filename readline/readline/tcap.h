@@ -51,9 +51,9 @@ extern int tgetflag ();
 extern int tgetnum ();
 extern char *tgetstr ();
 
-extern int tputs ();
+extern int tputs(const char *, int, int (*)(int));
 
-extern char *tgoto ();
+extern char *tgoto(const char *cap, int col, int row);
 
 #endif /* HAVE_TERMCAP_H */
 

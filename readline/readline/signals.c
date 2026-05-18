@@ -56,11 +56,14 @@
 #  endif /* !VOID_SIGHANDLER */
 #endif /* !RETSIGTYPE */
 
+#define SIGHANDLER_RETURN return
+/*
 #if defined (VOID_SIGHANDLER)
 #  define SIGHANDLER_RETURN return
 #else
 #  define SIGHANDLER_RETURN return (0)
 #endif
+*/
 
 /* This typedef is equivalent to the one for Function; it allows us
    to say SigHandler *foo = signal (SIGKILL, SIG_IGN); */
